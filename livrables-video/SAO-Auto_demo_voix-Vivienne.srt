@@ -1,0 +1,252 @@
+1
+00:00:01,150 --> 00:00:02,553
+Bonjour et bienvenue.
+
+2
+00:00:02,633 --> 00:00:06,800
+Aujourd'hui, nous vous proposons de découvrir une maquette du site web imaginé
+
+3
+00:00:06,800 --> 00:00:09,364
+pour le garage SAO AUTO Services, à Ouagadougou.
+
+4
+00:00:09,444 --> 00:00:13,189
+Nous allons parcourir son univers, ses rubriques, et la manière dont vos futurs
+
+5
+00:00:13,189 --> 00:00:15,607
+clients pourraient découvrir vos services en ligne.
+
+6
+00:00:16,957 --> 00:00:21,622
+Voici la page d'accueil. Dès l'arrivée, le visiteur comprend qui vous êtes et ce que
+
+7
+00:00:21,622 --> 00:00:22,288
+vous faites.
+
+8
+00:00:22,369 --> 00:00:26,858
+Le message principal, « Votre véhicule entre de bonnes mains », reprend la promesse du
+
+9
+00:00:26,858 --> 00:00:29,676
+garage, avec le rouge et le bleu marine de votre logo.
+
+10
+00:00:29,756 --> 00:00:34,571
+Juste en dessous, deux boutons bien visibles : appeler le garage, ou lui écrire sur
+
+11
+00:00:34,571 --> 00:00:35,093
+WhatsApp.
+
+12
+00:00:36,442 --> 00:00:40,757
+En descendant, les six domaines du garage sont présentés en un coup d'œil :
+
+13
+00:00:40,757 --> 00:00:45,706
+diagnostic, mécanique générale, électricité auto, tuning, entretien toutes marques, et
+
+14
+00:00:45,706 --> 00:00:46,051
+pneus.
+
+15
+00:00:46,132 --> 00:00:50,437
+Chaque carte mène vers une page détaillée, pour que le visiteur trouve vite le service
+
+16
+00:00:50,437 --> 00:00:51,138
+qu'il cherche.
+
+17
+00:00:52,488 --> 00:00:56,835
+Plus bas, quatre raisons de choisir le garage, puis une bande de photos réelles de
+
+18
+00:00:56,835 --> 00:00:57,365
+l'atelier.
+
+19
+00:00:57,445 --> 00:01:00,797
+De quoi rassurer un nouveau client avant même qu'il ne se déplace.
+
+20
+00:01:02,148 --> 00:01:06,308
+La page d'accueil se termine par un aperçu des conseils aux automobilistes, puis par un
+
+21
+00:01:06,308 --> 00:01:07,455
+nouvel appel à l'action.
+
+22
+00:01:07,534 --> 00:01:10,983
+Ainsi, le visiteur n'est jamais loin d'un moyen de vous contacter.
+
+23
+00:01:12,333 --> 00:01:14,222
+Passons à la rubrique Services.
+
+24
+00:01:14,302 --> 00:01:18,262
+Chaque domaine dispose de son propre bloc, avec une description claire.
+
+25
+00:01:18,342 --> 00:01:23,366
+La mécanique générale détaille par exemple le freinage, la direction, la suspension ou
+
+26
+00:01:23,366 --> 00:01:24,768
+encore les silent blocs.
+
+27
+00:01:24,849 --> 00:01:29,715
+Sous chaque service, deux boutons : demander un devis, ou appeler directement.
+
+28
+00:01:31,064 --> 00:01:35,687
+Le bouton de devis ouvre le formulaire de contact, avec le service déjà sélectionné.
+
+29
+00:01:35,767 --> 00:01:39,409
+Le visiteur renseigne son nom, son téléphone et son véhicule.
+
+30
+00:01:39,490 --> 00:01:43,701
+Un clic suffit ensuite pour préparer un message WhatsApp, prêt à être envoyé au
+
+31
+00:01:43,701 --> 00:01:47,325
+garage. Pour cette démonstration, nous ne l'envoyons évidemment pas.
+
+32
+00:01:47,405 --> 00:01:52,088
+Cette page rassemble aussi le téléphone, l'adresse, l'e-mail et un lien d'itinéraire.
+
+33
+00:01:53,437 --> 00:01:56,421
+La galerie Réalisations montre l'atelier en images.
+
+34
+00:01:56,501 --> 00:02:01,406
+Le visiteur peut filtrer les photos par catégorie : atelier, mécanique, équipe ou
+
+35
+00:02:01,406 --> 00:02:02,072
+événements.
+
+36
+00:02:02,152 --> 00:02:05,988
+Un clic agrandit la photo, et il peut ensuite passer d'une image à l'autre.
+
+37
+00:02:07,338 --> 00:02:10,895
+La rubrique Conseils reprend les bons réflexes à adopter pendant la saison des
+
+38
+00:02:10,895 --> 00:02:11,214
+pluies.
+
+39
+00:02:11,294 --> 00:02:15,638
+C'est un contenu utile, qui valorise l'expertise du garage et donne une raison de
+
+40
+00:02:15,638 --> 00:02:16,710
+revenir sur le site.
+
+41
+00:02:18,060 --> 00:02:22,732
+Enfin, la page À propos présente le garage, son approche en trois temps : diagnostic,
+
+42
+00:02:22,732 --> 00:02:27,458
+maintenance et réparation, et sa communauté de plus de dix mille abonnés sur Facebook.
+
+43
+00:02:28,808 --> 00:02:32,1000
+Et comme beaucoup de visiteurs utiliseront leur téléphone, le site s'adapte aux petits
+
+44
+00:02:32,1000 --> 00:02:33,341
+écrans.
+
+45
+00:02:33,421 --> 00:02:37,630
+Un menu compact, et une barre fixe en bas avec les boutons Appeler et WhatsApp,
+
+46
+00:02:37,630 --> 00:02:39,069
+toujours à portée de pouce.
+
+47
+00:02:40,419 --> 00:02:45,185
+Au-delà de la maquette, voici ce qu'un site web peut apporter à SAO AUTO Services.
+
+48
+00:02:45,265 --> 00:02:48,923
+Une vitrine ouverte en permanence : les automobilistes peuvent découvrir vos
+
+49
+00:02:48,923 --> 00:02:51,570
+services à toute heure, même quand l'atelier est fermé.
+
+50
+00:02:51,650 --> 00:02:55,659
+Une image professionnelle, qui rassure avant même le premier contact.
+
+51
+00:02:55,739 --> 00:03:00,477
+Des demandes simplifiées : un appel ou un message WhatsApp en un clic, surtout depuis
+
+52
+00:03:00,477 --> 00:03:01,034
+un mobile.
+
+53
+00:03:01,114 --> 00:03:05,018
+Une présence qui vous appartient : vos services, vos photos et vos conseils sont
+
+54
+00:03:05,018 --> 00:03:08,386
+réunis au même endroit, sans dépendre uniquement des réseaux sociaux.
+
+55
+00:03:08,466 --> 00:03:11,602
+Et un site peut aussi aider les automobilistes de Ouagadougou à vous
+
+56
+00:03:11,602 --> 00:03:13,815
+trouver, quand ils cherchent un garage en ligne.
+
+57
+00:03:15,165 --> 00:03:18,545
+Voilà pour cette première présentation de votre projet de site web.
+
+58
+00:03:18,624 --> 00:03:22,303
+Cette maquette vous permet déjà de visualiser une première direction possible
+
+59
+00:03:22,303 --> 00:03:23,688
+pour votre présence en ligne.
+
+60
+00:03:23,768 --> 00:03:27,688
+Les textes, les photos et les rubriques peuvent encore évoluer selon vos souhaits.
+
+61
+00:03:27,769 --> 00:03:31,761
+Nous serions ravis de connaître votre avis, de répondre à vos questions, et d'échanger
+
+62
+00:03:31,761 --> 00:03:34,963
+avec vous sur les ajustements à apporter pour donner vie à ce projet.
+
+63
+00:03:35,043 --> 00:03:36,149
+Qu'en pensez-vous ?
+
